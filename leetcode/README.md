@@ -1,28 +1,34 @@
-# Ransom Note (Easy)
+# Longest Palindrome (Easy)
 
 ---
 
-<p>Given two strings <code>ransomNote</code> and <code>magazine</code>, return <code>true</code><em> if </em><code>ransomNote</code><em> can be constructed by using the letters from </em><code>magazine</code><em> and </em><code>false</code><em> otherwise</em>.</p>
+<p>Given a string <code>s</code> which consists of lowercase or uppercase letters, return the length of the <strong>longest <span data-keyword="palindrome-string">palindrome</span></strong>&nbsp;that can be built with those letters.</p>
 
-<p>Each letter in <code>magazine</code> can only be used once in <code>ransomNote</code>.</p>
+<p>Letters are <strong>case sensitive</strong>, for example, <code>&quot;Aa&quot;</code> is not considered a palindrome.</p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
-<pre><strong>Input:</strong> ransomNote = "a", magazine = "b"
-<strong>Output:</strong> false
-</pre><p><strong class="example">Example 2:</strong></p>
-<pre><strong>Input:</strong> ransomNote = "aa", magazine = "ab"
-<strong>Output:</strong> false
-</pre><p><strong class="example">Example 3:</strong></p>
-<pre><strong>Input:</strong> ransomNote = "aa", magazine = "aab"
-<strong>Output:</strong> true
+
+<pre>
+<strong>Input:</strong> s = &quot;abccccdd&quot;
+<strong>Output:</strong> 7
+<strong>Explanation:</strong> One longest palindrome that can be built is &quot;dccaccd&quot;, whose length is 7.
 </pre>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<pre>
+<strong>Input:</strong> s = &quot;a&quot;
+<strong>Output:</strong> 1
+<strong>Explanation:</strong> The longest palindrome that can be built is &quot;a&quot;, whose length is 1.
+</pre>
+
 <p>&nbsp;</p>
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>1 &lt;= ransomNote.length, magazine.length &lt;= 10<sup>5</sup></code></li>
-	<li><code>ransomNote</code> and <code>magazine</code> consist of lowercase English letters.</li>
+	<li><code>1 &lt;= s.length &lt;= 2000</code></li>
+	<li><code>s</code> consists of lowercase <strong>and/or</strong> uppercase English&nbsp;letters only.</li>
 </ul>
 
 
